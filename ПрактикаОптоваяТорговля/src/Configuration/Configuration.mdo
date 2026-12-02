@@ -62,6 +62,7 @@
   <roles>Role.ЧтениеНСИ</roles>
   <commonModules>CommonModule.Пользователи</commonModules>
   <commonModules>CommonModule.РаботаСЦенами</commonModules>
+  <xDTOPackages>XDTOPackage.ПакетКосвенныеРасходы</xDTOPackages>
   <functionalOptions>FunctionalOption.ПоказыватьСклады</functionalOptions>
   <constants>Constant.Тест</constants>
   <constants>Constant.УчетПоСкладам</constants>
@@ -84,6 +85,8 @@
   <reports>Report.АктСверки</reports>
   <reports>Report.Продажи</reports>
   <reports>Report.ЧистаяПрибыль</reports>
+  <dataProcessors>DataProcessor.ЗагрузкаДоговоровИзExcel</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаКосвенныхРасходовИзXML</dataProcessors>
   <dataProcessors>DataProcessor.ПереносЦенИзСправочника</dataProcessors>
   <informationRegisters>InformationRegister.ЦеныНоменклатуры</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателем</accumulationRegisters>

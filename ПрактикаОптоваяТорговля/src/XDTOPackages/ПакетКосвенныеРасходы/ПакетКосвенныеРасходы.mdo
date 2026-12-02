@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ab7ac881-1a81-45dd-a53a-c48a07158cfa">
+  <name>ПакетКосвенныеРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пакет косвенные расходы</value>
+  </synonym>
+  <namespace>http://example.com</namespace>
+</mdclass:XDTOPackage>
