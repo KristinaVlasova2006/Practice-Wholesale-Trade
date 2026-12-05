@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d45aa900-6982-42d7-ae9c-f08dcfc625c1">
+  <producedTypes>
+    <objectType typeId="62ea5b9e-6c7c-411d-bce9-04a2653d0f18" valueTypeId="ca521cdb-c72d-434a-b122-f8fb72f4db8e"/>
+    <managerType typeId="19df74b4-3d8f-4bab-b2a4-4068b4fd92e9" valueTypeId="39a299d5-535a-4b9d-9544-c48106db97d5"/>
+  </producedTypes>
+  <name>ЗагрузкаКосвенныхРасходовИзXMLФон</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка косвенных расходов из XMLФон</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаКосвенныхРасходовИзXMLФон.Form.Форма</defaultForm>
+  <forms uuid="ddb13906-9bf3-486b-b323-30c6ef9c8b7f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e967da1a-1395-445e-917b-73da3d7c88e5">
+  <name>ЗагрузкаКосвенныхРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка косвенных расходов</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>
